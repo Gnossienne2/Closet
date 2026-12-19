@@ -1,0 +1,6 @@
+{
+  "name": "Atelier — Armario Personal",
+  "description": "Armario digital personal para organizar tus prendas en formato catálogo con IA y diseñar conjuntos por colecciones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
